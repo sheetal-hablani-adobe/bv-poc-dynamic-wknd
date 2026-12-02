@@ -17,7 +17,8 @@ import { createOptimizedPicture } from '../../scripts/aem.js';
  */
 
 const DEFAULT_DISPLAY = 4;
-const INDEX_PATH = '/query-index.json';
+// codeBasePath is '' on the site and '/assembled' when the edge function assembles the page
+const INDEX_PATH = `${window.hlx?.codeBasePath || ''}/query-index.json`;
 const ADVENTURES_PREFIX = '/us/en/adventures/';
 const ADVENTURES_LISTING = '/us/en/adventures';
 

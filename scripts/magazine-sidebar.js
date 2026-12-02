@@ -12,7 +12,8 @@
  * in sync as articles are added — the same pattern as magazine-cards.
  */
 
-const INDEX_PATH = '/query-index.json';
+// codeBasePath is '' on the site and '/assembled' when the edge function assembles the page
+const INDEX_PATH = `${window.hlx?.codeBasePath || ''}/query-index.json`;
 const MAGAZINE_PREFIX = '/us/en/magazine/';
 const SIDEBAR_COUNT = 4;
 
