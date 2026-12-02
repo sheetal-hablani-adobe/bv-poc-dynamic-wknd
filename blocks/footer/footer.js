@@ -1,5 +1,6 @@
 // eslint-disable-next-line import/no-unresolved
 import { networkFromLabel } from '../../scripts/social-icons.js';
+import takeAssembledFragment from '../../scripts/edge-assembled.js';
 
 /**
  * Fetch the footer fragment as plain HTML.
@@ -9,6 +10,8 @@ import { networkFromLabel } from '../../scripts/social-icons.js';
  * 404 for /content/footer.plain.html (and localhost never 404s for /footer...).
  */
 async function loadFooterFragment() {
+  const assembled = takeAssembledFragment('footer'); // filled in at the edge (/assembled/*)
+  if (assembled) return assembled;
   const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
   const paths = isLocal
     ? ['/content/footer.plain.html', '/footer.plain.html']

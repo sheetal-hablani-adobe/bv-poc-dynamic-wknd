@@ -1,3 +1,5 @@
+import takeAssembledFragment from '../../scripts/edge-assembled.js';
+
 // media query match that indicates desktop width
 const isDesktop = window.matchMedia('(min-width: 900px)');
 
@@ -9,6 +11,8 @@ const isDesktop = window.matchMedia('(min-width: 900px)');
  * 404 for /content/nav.plain.html (and localhost never 404s for /nav...).
  */
 async function loadNavFragment() {
+  const assembled = takeAssembledFragment('nav'); // filled in at the edge (/assembled/*)
+  if (assembled) return assembled;
   const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
   const paths = isLocal
     ? ['/content/nav.plain.html', '/nav.plain.html']
