@@ -36,9 +36,12 @@
   background-color: #e2e2e2;
 }
 
+/* dev-plugin-demo: active tab uses the WKND yellow with a dark underline */
 .tabs .tabs-list button[aria-selected='true'] {
-  background-color: var(--text-color);
-  color: var(--background-color);
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 var(--text-color);
   cursor: initial;
 }
 

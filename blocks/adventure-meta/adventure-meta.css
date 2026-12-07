@@ -1,17 +1,21 @@
 /* wknd key-facts list: a vertical stack of label/value items, each with a 5px
    grey left accent bar; the value sits directly below its label. */
+
+/* dev-plugin-demo: key facts as a two-column grid of cards with a yellow accent */
 .adventure-meta .adventure-meta-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
   margin: 24px 0;
 }
 
 .adventure-meta .adventure-meta-item {
-  border-left: 5px solid #ebebeb;
-  padding: 6px 0 6px 18px; /* wknd items sit taller than a bare label+value */
-  margin-bottom: 24px;
-}
-
-.adventure-meta .adventure-meta-item:last-child {
+  border-left: 5px solid var(--accent-color);
+  border-radius: 8px;
+  padding: 14px 16px;
   margin-bottom: 0;
+  background-color: var(--light-color);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 8%);
 }
 
 .adventure-meta .adventure-meta-label {
@@ -25,7 +29,7 @@
 
 .adventure-meta .adventure-meta-value {
   margin: 8px 0 0; /* wknd: clear gap between label and its value */
-  font-size: var(--body-font-size-xs);
+  font-size: var(--body-font-size-m);
   font-weight: 600;
   line-height: 1.5;
   text-transform: uppercase;
