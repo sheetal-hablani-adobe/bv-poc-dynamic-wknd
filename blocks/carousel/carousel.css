@@ -16,6 +16,9 @@ main > .section > .carousel-container {
 
 .carousel .carousel-slides-container {
   position: relative;
+
+  /* dev-plugin-demo: thick yellow band under the banner */
+  border-bottom: 10px solid var(--accent-color);
 }
 
 .carousel .carousel-slides,
@@ -68,6 +71,7 @@ main > .section > .carousel-container {
   height: 100%;
   width: 100%;
   object-fit: cover;
+  filter: saturate(1.35) contrast(1.08); /* dev-plugin-demo: punchier photo */
 }
 
 /*
