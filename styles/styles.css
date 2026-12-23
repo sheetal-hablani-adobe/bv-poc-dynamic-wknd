@@ -29,8 +29,11 @@ body.appear {
   display: block;
 }
 
+/* Reserve the nav height before the header loads, then grow with it: on mobile
+   the nav is taller (tools strip + brand row), and a fixed height let it cover
+   the top of the page content. */
 header {
-  height: var(--nav-height);
+  min-height: var(--nav-height);
 }
 
 /* Desktop: make the header a sticky, self-sizing bar that stays pinned while
