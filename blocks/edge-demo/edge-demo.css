@@ -24,3 +24,8 @@
 .edge-demo.error .edge-demo-output {
   border-left-color: #c9252d;
 }
+
+/* "Source | browser" variant: weather fetched by the browser, no edge function */
+.edge-demo.browser .edge-demo-output {
+  border-left-color: #8a8a8a;
+}
